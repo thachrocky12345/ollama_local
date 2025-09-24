@@ -1,6 +1,4 @@
 .DS_Store
-.vscode
-.env
 .venv
 .swp
 dist
@@ -15,3 +13,5 @@ __debug_bin*
 llama/build
 llama/vendor
 /ollama
+config.bat
+node_modules
