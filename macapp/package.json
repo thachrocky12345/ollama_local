@@ -5,7 +5,7 @@
   "description": "ollama",
   "main": ".webpack/main",
   "scripts": {
-    "start": "electron-forge start",
+    "start": "node init && electron-forge start",
     "package": "electron-forge package --arch universal",
     "package:sign": "SIGN=1 electron-forge package --arch universal",
     "make": "electron-forge make --arch universal",
