@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "charactergen": "tsx character-generator.ts", 
-    "start": "tsx mentors.ts"
+    "charactergen": "tsx character-generator.ts",
+    "start": "node init && tsx mentors.ts"
   },
   "dependencies": {
     "fs": "^0.0.1-security",
